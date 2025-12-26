@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submission Success</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#f5f8ff; color:#333; }
+        .container { max-width:700px; margin:80px auto; background:white; padding:40px; border-radius:8px; text-align:center; box-shadow:0 5px 20px rgba(0,0,0,0.08)}
+        .ok { color:#2e7d32; font-size:1.1rem; }
+        a { color:#3949ab; text-decoration:none; font-weight:600 }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✅ Application received</h1>
+        <p class="ok">Thank you — your application has been submitted and saved to the database.</p>
+        <p><a href="{% url 'index' %}">Submit another application</a></p>
+    </div>
+</body>
+</html>
